@@ -1,0 +1,7 @@
+IArf285fZhWeuaO3B/dSZBccl5NlLWSlcAW5h1yUx36n/D+Y74duVjBUbiMp5WN5t1mH+AqEz3hcZse8cMglAXx5rJ7dmZ7E4hP96PkWwpTgPCDUKI6s/HNFy1Ycx8mKqngFjee6TYBI3fX7dspvtbOfQ3xeOw7VSoRHL/6+EzWUP12slAt3OW+p2wOeoY/nqU9ua8ZyBgGxWpcxCTRb2H53GvUIS8hJLcd8GGY5uUDZ5JBnC+GeVMzXspQkGsiHyuGPrcfisV2e13S07C+WTOHuxLdkha7AKGCw29t592u0uJFsOQkRjplW5Rkh/x/rqDJxB5zzEltceR1+Y6og1w==
+app=app.rona.foto
+v=32
+n=0.32
+min=31
+notes=Pembaruan pertama lewat aplikasi, untuk memastikan tombol ini jalan.
+files=index.html|426968|6d72fb937a2880d2027eb540d4cb166b320a9a3177aa031ec6293921e12fa78a;seg-worker.js|973|a9706d33b27cbe419f81e0ff2b241d4eb774893bb822ccfc1103164b44cacbdb
