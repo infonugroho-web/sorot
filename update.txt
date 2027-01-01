@@ -1,7 +1,7 @@
-DMq/E14YpFWdstk8TwbDJYcg3Bl3l7Ty0iswj1sudzATriluOsUWFw1FLn1foCdNSqEkbq3Aqnv+AKES05riLwOySkuCggV2hf+1arxI30FQU2lZdBCRDdTlc7w8Fk1p03P04GMh/S0kiQ4S0p2nvIK8XU1EW1WecFpTlW2TfHlvbNVHOgCu7++pvEUkcQfvXqtQ46XChLn3t5rjVbftmIW8/1ITXXvjZD5mi8vm7LM4/BpzJ2SqOYoLLhZ/XSoSe1x7JNEhmT50zjDu90I64WIqrJTqzYpg4DfVxiKxLuNK49nnQFpNRmd0ACAszwkCqfB4/U0AN46D9rEHx+7kYg==
+eT1HB6LLhn7Xh8U93jTNuugb0kqxbwcAs+ENil5AEyvJr1MY2O/wVy455/ECk2fyiymIh7ycO2q8jzZs2VKHzYEzCmxSYNdVR38QGSafjS4+mu00UjK9XykoVQFBMlWnmfvlu1nsEVZ4/szpPWF5zurWlr6wGuajAKZJWfLkaK5UtGji/eHLmWe0VbmGHVFtfn+YEdlrA5/58FasxfpfjVsuXnwvJpPbcypUxjGsVUPfq4HZ+sm4ryphk8siZJ7xtLbbOw6ekY2nf7dHXKmIlTP6+w2wFRVY4J1RA6QN03QkF/Ehq0ob64b0qA4FT/CmZvBdP1v39DFcs1mZS6rbrA==
 app=app.rona.foto
-v=34
-n=0.34
+v=35
+n=0.35
 min=31
-notes=Edit satu ketuk: Preset, Fokus, Cahaya, Warna, dan Efek. Ketuk lagi untuk mengatur kekuatannya.
-files=index.html|456465|991507b9db5c1274c92043d24a1e859272e1ca13d6c3668d9197688f597eec7a;seg-worker.js|973|a9706d33b27cbe419f81e0ff2b241d4eb774893bb822ccfc1103164b44cacbdb
+notes=Orang di foto ramai dikenali utuh, kaki tidak melayang, bokeh lebih alami, Motion Blur dan Tilt-Shift lebih rapi.
+files=index.html|462082|2d01517ff8a77d4353aee1a0c0a94aee82321302d56c84faae9ec7d7cab8645c;seg-worker.js|6012|d8d2a26cdfa53cf7186130898d277994d5d9b46966cad59f9e37f68342bf2e65
